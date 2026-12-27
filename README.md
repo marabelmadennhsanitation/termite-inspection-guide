@@ -42,3 +42,10 @@ Reference: [Abu Dhabi Quality and Conformity Council — termite-control guideli
 | الفجيرة | [فحص الرمة](https://mustafahhvghmu-lmpoq.wordpress.com/fujairah-termite-inspection/) |
 
 [المكتبة الأم للمكافحة](https://github.com/marabelmadennhsanitation/pest-control-services) · هذه إرشادات توعوية، ليست تشخيصاً أو ضماناً للتغطية الفورية؛ تُراجع منطقة العقار وملاءمة العمل والموافقات قبل التنفيذ. لا تُنشر بيانات العملاء في Issues.
+
+
+## مواد توعوية مرتبطة | Related educational posts
+
+- [Reddit — خمس علامات مبكرة والفرق بين الفحص قبل البناء وبعده](https://www.reddit.com/r/u_maribsanitation1/comments/1yuhwjt/)
+- [Instagram — فيديو توعوي عن الفرق بين الوقاية قبل البناء والمعالجة بعده](https://www.instagram.com/reel/DhcHofIhbda/)
+- [Pinterest — فحص علامات النمل الأبيض في الفجيرة](https://www.pinterest.com/pin/1121537113495471776/)
