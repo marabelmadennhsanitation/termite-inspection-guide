@@ -49,3 +49,15 @@ Reference: [Abu Dhabi Quality and Conformity Council — termite-control guideli
 - [Reddit — خمس علامات مبكرة والفرق بين الفحص قبل البناء وبعده](https://www.reddit.com/r/u_maribsanitation1/comments/1yuhwjt/)
 - [Instagram — فيديو توعوي عن الفرق بين الوقاية قبل البناء والمعالجة بعده](https://www.instagram.com/reel/DhcHofIhbda/)
 - [Pinterest — فحص علامات النمل الأبيض في الفجيرة](https://www.pinterest.com/pin/1121537113495471776/)
+
+
+## المكتبة الموسعة | Extended educational library
+
+- [عرض الدليل التفاعلي للقراءة (GitHub Pages)](https://marabelmadennhsanitation.github.io/termite-inspection-guide/)
+- [سبع حالات فحص ووقاية — Subservices](SUBSERVICES.md)
+- [28 صفحة حي متخصصة و11 مرجعاً عاماً — UAE area directory](AREA-DIRECTORY.md)
+- [11 مقالاً داعماً و6 مراجع إنجليزية — Reading library](SUPPORT-ARTICLES.md)
+
+![صورة توضيحية لمراجعة مخطط أساسات مشروع بناء](https://maribsanitation.wordpress.com/wp-content/uploads/2026/11/termite-pre-construction-site-review.webp)
+
+> صورة تعليمية توضيحية وليست سجلاً موثقاً لعمل ميداني. تتضمن الصفحة سجلاً ورقياً من ست نقاط لتوثيق الأدلة دون مشاركة بيانات شخصية أو إرسالها.
