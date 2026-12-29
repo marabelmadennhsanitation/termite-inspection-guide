@@ -57,6 +57,7 @@ Reference: [Abu Dhabi Quality and Conformity Council — termite-control guideli
 - [سبع حالات فحص ووقاية — Subservices](SUBSERVICES.md)
 - [28 صفحة حي متخصصة و11 مرجعاً عاماً — UAE area directory](AREA-DIRECTORY.md)
 - [11 مقالاً داعماً و6 مراجع إنجليزية — Reading library](SUPPORT-ARTICLES.md)
+- [نموذج مقارنة عروض مكافحة النمل الأبيض قبل البناء وبعده — Scope and handover checklist](TERMITE-SCOPE-CHECKLIST.md) — جدول نطاقات الفحص والتوثيق والتسليم بحسب مرحلة المشروع.
 
 ![صورة توضيحية لمراجعة مخطط أساسات مشروع بناء](https://maribsanitation.wordpress.com/wp-content/uploads/2026/11/termite-pre-construction-site-review.webp)
 
