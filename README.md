@@ -92,3 +92,5 @@ Reference: [Abu Dhabi Quality and Conformity Council — termite-control guideli
 - [X — فحص النمل الأبيض في عجمان](https://x.com/i/status/2138221283934683515)
 - [X — فحص النمل الأبيض في أم القيوين](https://x.com/i/status/2138221623702614487)
 - [X — تمييز تلف الأخشاب والرطوبة في الفجيرة](https://x.com/i/status/2138221959284727888)
+
+- [LinkedIn — مكافحة النمل الأبيض في الإمارات: فحص الرمة وحماية الفلل والمنازل](https://www.linkedin.com/feed/update/urn:li:share:7544000890307756032)
