@@ -62,3 +62,33 @@ Reference: [Abu Dhabi Quality and Conformity Council — termite-control guideli
 ![صورة توضيحية لمراجعة مخطط أساسات مشروع بناء](https://maribsanitation.wordpress.com/wp-content/uploads/2026/11/termite-pre-construction-site-review.webp)
 
 > صورة تعليمية توضيحية وليست سجلاً موثقاً لعمل ميداني. تتضمن الصفحة سجلاً ورقياً من ست نقاط لتوثيق الأدلة دون مشاركة بيانات شخصية أو إرسالها.
+
+
+## منشورات إضافية حسب الخدمة | Published educational posts
+
+روابط مباشرة إلى مواد مأرب المدينة المنشورة؛ لا تعد تشخيصًا أو دليلًا على تنفيذ أعمال بعقار بعينه.
+
+- [Reddit — الشارقة: تمييز تلف إطار الباب والرطوبة](https://www.reddit.com/user/maribsanitation1/comments/1yujz75/)
+- [Reddit — دبي: فحص الأثاث والجدران المشتركة](https://www.reddit.com/user/maribsanitation1/comments/1yuk10g/)
+- [Reddit — رأس الخيمة: توثيق العلامات قبل استلام العقار](https://www.reddit.com/user/maribsanitation1/comments/1yuk1so/)
+- [Reddit — أبوظبي: الوقاية أثناء البناء وفحص المباني القائمة](https://www.reddit.com/user/maribsanitation1/comments/1yuk2lh/)
+- [Reddit — عجمان: تمييز تلف الخشب والرطوبة](https://www.reddit.com/user/maribsanitation1/comments/1yuk38x/)
+- [Reddit — أم القيوين: فحص محيط الفيلا](https://www.reddit.com/user/maribsanitation1/comments/1yuk41y/)
+- [Reddit — الفجيرة: عودة الأثر الطيني بعد الفحص](https://www.reddit.com/user/maribsanitation1/comments/1yuk5if/)
+- [Reddit — الإمارات السبع: أربع علامات تستدعي فحص الأخشاب](https://www.reddit.com/user/maribsanitation1/comments/1yudjem/)
+- [Reddit — الوقاية من النمل الأبيض قبل البناء](https://www.reddit.com/user/maribsanitation1/comments/1yuhyiv/)
+- [Reddit — فحص النمل الأبيض بعد البناء](https://www.reddit.com/user/maribsanitation1/comments/1yuhz0p/)
+- [Reddit — خمسة أسئلة قبل اختيار عرض المعالجة](https://www.reddit.com/user/maribsanitation1/comments/1yuisi6/)
+- [TikTok — علامات النمل الأبيض في الشارقة](https://www.tiktok.com/@marab_elmadennh_ph/video/7724817682981276929)
+- [TikTok — مكافحة النمل الأبيض في دبي](https://www.tiktok.com/@marab_elmadennh_ph/video/7724818216454819078)
+- [TikTok — مؤشرات الرمة في رأس الخيمة](https://www.tiktok.com/@marab_elmadennh_ph/video/7724818417982688532)
+- [TikTok — توثيق المسارات الطينية والأجنحة دون إتلاف الأثر](https://www.tiktok.com/@marab_elmadennh_ph/video/7723820757251345685)
+- [Instagram — الشارقة: تلف إطار الباب أم الرطوبة؟](https://www.instagram.com/p/DhdJULvDJEu/)
+- [X — فحص ومكافحة النمل الأبيض في الإمارات](https://x.com/i/status/2138224883473735755)
+- [X — النمل الأبيض في الشارقة](https://x.com/i/status/2138219275022368901)
+- [X — النمل الأبيض في دبي](https://x.com/i/status/2138219824824393775)
+- [X — النمل الأبيض في رأس الخيمة](https://x.com/i/status/2138220592935678323)
+- [X — فحص النمل الأبيض في أبوظبي](https://x.com/i/status/2138220932992733228)
+- [X — فحص النمل الأبيض في عجمان](https://x.com/i/status/2138221283934683515)
+- [X — فحص النمل الأبيض في أم القيوين](https://x.com/i/status/2138221623702614487)
+- [X — تمييز تلف الأخشاب والرطوبة في الفجيرة](https://x.com/i/status/2138221959284727888)
